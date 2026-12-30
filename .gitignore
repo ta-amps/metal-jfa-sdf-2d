@@ -1,0 +1,6 @@
+metal-jfa-sdf-2d
+*.o
+*.metallib
+__pycache__/
+.DS_Store
+verify_tmp/
